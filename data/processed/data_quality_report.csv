@@ -1,0 +1,9 @@
+service,total_records,mismatches,mismatch_percentage
+CloudFront,5484,0,0.0
+EBS,18126,0,0.0
+EC2,13225,0,0.0
+Lambda,7658,3173,41.43
+RDS,3282,0,0.0
+Redshift,1695,22,1.3
+S3,15316,0,0.0
+SageMaker,1641,333,20.29
