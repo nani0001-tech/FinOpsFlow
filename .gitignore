@@ -2,3 +2,11 @@
 __pycache__/
 *.pyc
 *.duckdb
+# dbt generated files
+logs/
+target/
+dbt_packages/
+
+# Python generated files
+__pycache__/
+*.pyc

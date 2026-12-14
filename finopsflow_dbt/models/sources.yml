@@ -1,0 +1,10 @@
+
+version: 2
+
+sources:
+  - name: finopsflow
+    schema: main
+    tables:
+      - name: cloud_costs
+
+      - name: daily_usage

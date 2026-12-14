@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: daily_cloud_cost
+    description: "Daily cloud cost aggregated by team, service, and region."
+    columns:
+      - name: usage_date
+        data_tests:
+          - not_null
+      - name: team
+        data_tests:
+          - not_null
+      - name: total_cost
+        data_tests:
+          - not_null
+
+  - name: unit_economics
+    description: "Team-level cloud cost and usage metrics."
+    columns:
+      - name: team
+        data_tests:
+          - not_null
+          - unique
+      - name: total_cloud_cost
+        data_tests:
+          - not_null
+      - name: total_dau
+        data_tests:
+          - not_null
+      - name: total_api_calls
+        data_tests:
+          - not_null
