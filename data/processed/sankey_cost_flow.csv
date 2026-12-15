@@ -1,0 +1,26 @@
+source,target,value
+Data-Analytics,EC2,49318.8
+Data-Analytics,Redshift,40024.03
+Data-Analytics,S3,9527.49
+Engineering,EBS,138645.54
+Engineering,EC2,25984.45
+Engineering,Lambda,2255.7
+Engineering,RDS,45540.02
+Engineering,S3,42521.68
+ML-Research,EBS,31727.72
+ML-Research,EC2,49739.04
+ML-Research,S3,12847.55
+ML-Research,SageMaker,110512.81
+Marketing-Web,CloudFront,7394.84
+Marketing-Web,EC2,41649.45
+Marketing-Web,Lambda,448.47
+Marketing-Web,S3,11818.11
+Platform-DevOps,CloudFront,53036.38
+Platform-DevOps,EBS,223436.86
+Platform-DevOps,EC2,17873.26
+Platform-DevOps,S3,11856.81
+Total Cloud Spend,Data-Analytics,98870.32
+Total Cloud Spend,Engineering,254947.4
+Total Cloud Spend,ML-Research,204827.11
+Total Cloud Spend,Marketing-Web,61310.87
+Total Cloud Spend,Platform-DevOps,306203.31

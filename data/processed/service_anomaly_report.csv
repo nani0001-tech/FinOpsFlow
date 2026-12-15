@@ -1,0 +1,9 @@
+service,normal_average,anomaly_average,increase_percentage
+Redshift,73.17,194.2,165.41
+CloudFront,110.48,207.83,88.12
+EBS,719.95,963.98,33.9
+SageMaker,202.03,266.36,31.84
+EC2,337.41,391.89,16.15
+Lambda,4.94,5.5,11.18
+RDS,83.25,90.53,8.74
+S3,161.92,172.1,6.28

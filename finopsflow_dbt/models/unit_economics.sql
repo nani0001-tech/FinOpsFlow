@@ -1,10 +1,37 @@
-WITH daily_team_cost AS (
+WITH non_shared_daily_cost AS (
     SELECT
         CAST(date AS DATE) AS usage_date,
         team,
         SUM(cost) AS daily_cloud_cost
     FROM {{ source('finopsflow', 'cloud_costs') }}
+    WHERE service NOT IN (
+        'EBS', 'EC2', 'S3', 'CloudFront', 'Lambda'
+    )
     GROUP BY CAST(date AS DATE), team
+),
+
+shared_daily_cost AS (
+    SELECT
+        usage_date,
+        team,
+        SUM(allocated_cost) AS daily_cloud_cost
+    FROM {{ ref('daily_shared_cost_allocation') }}
+    GROUP BY usage_date, team
+),
+
+combined_daily_cost AS (
+    SELECT * FROM non_shared_daily_cost
+    UNION ALL
+    SELECT * FROM shared_daily_cost
+),
+
+daily_team_cost AS (
+    SELECT
+        usage_date,
+        team,
+        SUM(daily_cloud_cost) AS daily_cloud_cost
+    FROM combined_daily_cost
+    GROUP BY usage_date, team
 ),
 
 daily_team_usage AS (
